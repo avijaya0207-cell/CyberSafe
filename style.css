@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background: #081526;
+color: white;
+line-height: 1.6;
+}
+
+header {
+text-align: center;
+padding: 25px;
+background: #102b48;
+}
+
+header h1 {
+color: #00e5ff;
+font-size: 35px;
+}
+
+nav {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 25px;
+padding: 18px;
+background: #06101d;
+}
+
+nav a, .profile a {
+color: #00e5ff;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav a:hover {
+color: white;
+}
+
+.hero {
+text-align: center;
+padding: 90px 20px;
+background: linear-gradient(135deg, #102b48, #064e70);
+}
+
+.hero h2 {
+font-size: 32px;
+margin-bottom: 15px;
+}
+
+.btn, button {
+display: inline-block;
+background: #00c8e8;
+color: #06101d;
+padding: 12px 22px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+margin-top: 15px;
+font-weight: bold;
+text-decoration: none;
+}
+
+section {
+padding: 45px 20px;
+text-align: center;
+}
+
+section h2 {
+color: #00e5ff;
+margin-bottom: 25px;
+}
+
+.cards {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.card {
+background: #142c45;
+padding: 25px;
+border-radius: 12px;
+max-width: 300px;
+margin: 15px auto;
+box-shadow: 0 4px 15px #0005;
+}
+
+.card h3 {
+color: #00e5ff;
+margin-bottom: 10px;
+}
+
+input {
+padding: 13px;
+width: 90%;
+max-width: 350px;
+border-radius: 8px;
+border: none;
+margin: 10px;
+}
+
+#passwordResult, #quizResult {
+margin-top: 15px;
+font-weight: bold;
+}
+
+.profile {
+background: #102b48;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background: #06101d;
+}
+
+@media(max-width: 600px) {
+.hero h2 {
+font-size: 25px;
+}
+
+nav {
+    gap: 15px;
+}
+
+}
